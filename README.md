@@ -11,9 +11,8 @@
 By day I work on cloud cost optimization: tagging, finding savings
 opportunities and making AWS bills make sense. That work lives in private repos.
 
-**This profile is my playground**: Linux desktop tinkering, small tools,
-cloud labs and whatever I felt like building.
+**Here you'll find** cloud labs, infrastructure experiments and small tools.
 
 ### Tools I reach for
 
-<img src="https://skillicons.dev/icons?i=aws,terraform,kubernetes,docker,python,bash,linux,qt,cpp,git" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=aws,terraform,kubernetes,docker,python,bash,linux,git" alt="Tech stack"/>
